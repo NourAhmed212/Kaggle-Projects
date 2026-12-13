@@ -1,2 +1,25 @@
 # Kaggle-Projects
-A curated index of Nour Ahmed's public Kaggle notebooks.
+A curated index of My public Kaggle notebooks.
+## Projects :
+1. [Loan Approval Prediction](https://www.kaggle.com/code/nourahmed34/project-7)
+2. [Medical Insurance Charges Analysis](https://www.kaggle.com/code/nourahmed34/project-3)
+3. [Bank Customer Churn Prediction](https://www.kaggle.com/code/nourahmed34/project-8)
+4. [Hospital Readmission Prediction](https://www.kaggle.com/code/nourahmed34/final-project-4)
+5. [Chest X-Ray Image Classification](https://www.kaggle.com/code/nourahmed34/project-12)
+6. [Diabetes Classification and EDA](https://www.kaggle.com/code/nourahmed34/diabetes-classification-eda)
+7. [Student Dropout and Academic Success Prediction](https://www.kaggle.com/code/nourahmed34/project-11)
+8. [Car Purchase Amount Prediction](https://www.kaggle.com/code/nourahmed34/project-4)
+9. [Heart Disease Classification with a Neural Network](https://www.kaggle.com/code/nourahmed34/project-10)
+10. [Brain Tumor MRI Classification](https://www.kaggle.com/code/nourahmed34/final-project-6)
+11. [Company Employee Data Analysis](https://www.kaggle.com/code/nourahmed34/project-2)
+12. [Fashion Apparel Image Classification](https://www.kaggle.com/code/nourahmed34/final-project-5)
+13. [Bank Customer Segmentation with K-Means](https://www.kaggle.com/code/nourahmed34/project-9)
+14. [Product Sales Data Analysis](https://www.kaggle.com/code/nourahmed34/final-project-3)
+15. [Heart Disease Classification with Logistic Regression](https://www.kaggle.com/code/nourahmed34/project-5)
+16. [Heart Disease Classification with Logistic Regression and Train/Test Split](https://www.kaggle.com/code/nourahmed34/project-6)
+17. [Happy vs. Sad Face Classification](https://www.kaggle.com/code/nourahmed34/final-project-1)
+18. [Heart Disease Exploratory Data Analysis](https://www.kaggle.com/code/nourahmed34/project-1)
+19. [Amazon E-Commerce Data Analysis](https://www.kaggle.com/code/nourahmed34/uni-final-project)
+20. [Credit Card Fraud Detection](https://www.kaggle.com/code/nourahmed34/final-project-2)
+21. [Student Grade Calculator](https://www.kaggle.com/code/nourahmed34/uni-project)
+```
